@@ -9,7 +9,7 @@ services:
       POSTGRES_USER: tomato_user
       POSTGRES_PASSWORD: tomato_local_pass
     ports:
-      - "5432:5432"
+      - "5433:5432"
     volumes:
       - tomato_postgres_data:/var/lib/postgresql/data
     healthcheck:
